@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team CSN - Growtopia</title>
+    <title>Team Dull - Growtopia</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>TEAM CSN</h1>
+        <h1>TEAM DULL</h1>
         <p>Official Growtopia Community & Trading Team</p>
         <div class="world-badge">Main World: <strong>CSNMAIN</strong></div>
     </header>
@@ -16,7 +16,7 @@
     <main>
         <section class="about">
             <h2>Tentang Kami</h2>
-            <p>Selamat datang di halaman resmi Team CSN. Kami adalah komunitas pemain Growtopia yang berfokus pada kolaborasi, event, dan proyek bersama.</p>
+            <p>Selamat datang di halaman resmi Team Dull. Kami adalah komunitas pemain Growtopia yang berfokus pada game reme, leme, dan Bj.</p>
         </section>
 
         <section class="roster">
