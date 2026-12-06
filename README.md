@@ -10,7 +10,7 @@
     <header>
         <h1>TEAM DULL</h1>
         <p>Official Growtopia Community & Trading Team</p>
-        <div class="world-badge">Main World: <strong>CSNMAIN</strong></div>
+        <div class="world-badge">Main World: <strong>DULPAK1</strong></div>
     </header>
 
     <main>
